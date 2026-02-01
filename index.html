@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Club Registration System - Database Presentation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Added 3D animated background particles -->
+  <div class="particles-3d">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <div class="presentation-container">
+    <div class="slides-wrapper" id="slidesWrapper">
+      
+      <!-- Slide 1: Title - Enhanced with more 3D elements -->
+      <section class="slide" data-slide="0">
+        <div class="slide-content title-slide">
+          <!-- Added orbiting rings around cube -->
+          <div class="cube-scene">
+            <div class="orbit-ring ring-1"></div>
+            <div class="orbit-ring ring-2"></div>
+            <div class="orbit-ring ring-3"></div>
+            <div class="cube-animation">
+              <div class="cube">
+                <div class="cube-face front">S</div>
+                <div class="cube-face back">I</div>
+                <div class="cube-face left">R</div>
+                <div class="cube-face right">DB</div>
+                <div class="cube-face top">CDM</div>
+                <div class="cube-face bottom">LDM</div>
+              </div>
+            </div>
+          </div>
+          <h1 class="main-title glitch-text">Math Club Registration System</h1>
+          <p class="subtitle">Database Design: From CDM to LDM</p>
+          <p class="author">Information System & Database</p>
+          <!-- Enhanced floating cards with 3D flip effect -->
+          <div class="floating-cards">
+            <div class="card-3d card-1">
+              <div class="card-inner">
+                <div class="card-front">Student</div>
+                <div class="card-back">Entity 1</div>
+              </div>
+            </div>
+            <div class="card-3d card-2">
+              <div class="card-inner">
+                <div class="card-front">Interview</div>
+                <div class="card-back">Entity 2</div>
+              </div>
+            </div>
+            <div class="card-3d card-3">
+              <div class="card-inner">
+                <div class="card-front">Registration</div>
+                <div class="card-back">Entity 3</div>
+              </div>
+            </div>
+          </div>
+          <p class="start-hint pulse-text">Press Arrow or click Next to begin</p>
+        </div>
+      </section>
+
+      <!-- Slide 2: CDM -->
+      <section class="slide" data-slide="1">
+        <div class="slide-content">
+          <h2 class="slide-title animate-title">Conceptual Data Model (CDM)</h2>
+          <p class="slide-subtitle">Entity-Relationship (E/R) Model - Peter Chen, 1976</p>
+          <div class="content-grid">
+            <!-- Added 3D tilt effect on hover -->
+            <div class="explanation-box tilt-3d">
+              <h3>E/R Model Concepts</h3>
+              <ul>
+                <li><strong>Entity:</strong> Representation of concrete/abstract objects</li>
+                <li><strong>Attribute:</strong> Property of an entity (atomic values)</li>
+                <li><strong>Identifier:</strong> Unique attribute (underlined)</li>
+                <li><strong>Relationship:</strong> Link between entities (verb)</li>
+                <li><strong>Cardinality:</strong> (min, max) participation</li>
+              </ul>
+            </div>
+            <div class="table-container tilt-3d">
+              <h3>Entities & Attributes</h3>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Entity</th>
+                    <th>Identifier</th>
+                    <th>Attributes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="entity student">Student</span></td>
+                    <td><u>IDStudent</u></td>
+                    <td>Name, Field</td>
+                  </tr>
+                  <tr>
+                    <td><span class="entity interview">Interview</span></td>
+                    <td><u>InterviewID</u></td>
+                    <td>Date, Hour</td>
+                  </tr>
+                  <tr>
+                    <td><span class="entity registration">Registration</span></td>
+                    <td><u>RegistrationID</u></td>
+                    <td>Name, Email</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="diagram-section tilt-3d">
+            <h3>E/R Diagram with Cardinalities</h3>
+            <!-- Added animated connection lines -->
+            <div class="er-diagram-proper animated-diagram">
+              <div class="entity-box-proper student-box pop-in">
+                <div class="entity-name">Student</div>
+                <div class="entity-attrs">
+                  <span class="identifier"><u>IDStudent</u></span>
+                  <span>Name</span>
+                  <span>Field</span>
+                </div>
+              </div>
+              <div class="connection-line"></div>
+              <div class="cardinality-label left-card bounce">1,n</div>
+              <div class="relationship-diamond spin-slow">
+                <span>Pass</span>
+              </div>
+              <div class="cardinality-label right-card bounce">1,1</div>
+              <div class="connection-line"></div>
+              <div class="entity-box-proper interview-box pop-in delay-1">
+                <div class="entity-name">Interview</div>
+                <div class="entity-attrs">
+                  <span class="identifier"><u>InterviewID</u></span>
+                  <span>Date</span>
+                  <span>Hour</span>
+                </div>
+              </div>
+            </div>
+            <div class="er-diagram-proper second-row animated-diagram">
+              <div class="entity-box-proper student-box-ref pop-in delay-2">
+                <div class="entity-name">Student</div>
+              </div>
+              <div class="connection-line"></div>
+              <div class="cardinality-label left-card bounce">1,n</div>
+              <div class="relationship-diamond spin-slow">
+                <span>Fill</span>
+              </div>
+              <div class="cardinality-label right-card bounce">1,1</div>
+              <div class="connection-line"></div>
+              <div class="entity-box-proper registration-box pop-in delay-3">
+                <div class="entity-name">Registration</div>
+                <div class="entity-attrs">
+                  <span class="identifier"><u>RegistrationID</u></span>
+                  <span>Name</span>
+                  <span>Email</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="cardinality-legend">
+            <h4>Cardinality Notation (min, max)</h4>
+            <div class="card-items">
+              <span><strong>0,1</strong> - Zero or one</span>
+              <span><strong>1,1</strong> - Exactly one</span>
+              <span><strong>0,n</strong> - Zero or many</span>
+              <span><strong>1,n</strong> - One or many</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 3: LDM -->
+      <section class="slide" data-slide="2">
+        <div class="slide-content">
+          <h2 class="slide-title animate-title">Logical Data Model (LDM)</h2>
+          <p class="slide-subtitle">Relational Model - Edgar F. Codd, 1969</p>
+          <div class="explanation-box tilt-3d">
+            <h3>Transformation Rules (CDM to LDM)</h3>
+            <ul>
+              <li><strong>Rule 1:</strong> Each entity becomes a relation (table)</li>
+              <li><strong>Rule 2:</strong> 1:n cardinality - Add FK in the "1" side table</li>
+              <li><strong>Rule 3:</strong> n:n cardinality - Create new relation with combined FKs</li>
+              <li><strong>Rule 4:</strong> 1:1 cardinality - Add FK to entity with higher min cardinality</li>
+            </ul>
+          </div>
+          <!-- Added 3D stacking effect for schema items -->
+          <div class="ldm-schema-container">
+            <h3>Relational Schema Notation</h3>
+            <div class="schema-notation schema-3d">
+              <div class="schema-item slide-in-left">
+                <span class="table-name">Student</span>(<span class="pk"><u>IDStudent</u></span>, Name, Field)
+              </div>
+              <div class="schema-item slide-in-left delay-1">
+                <span class="table-name">Interview</span>(<span class="pk"><u>InterviewID</u></span>, Date, Hour, <span class="fk">#IDStudent</span>)
+              </div>
+              <div class="schema-item slide-in-left delay-2">
+                <span class="table-name">Registration</span>(<span class="pk"><u>RegistrationID</u></span>, Name, Email, <span class="fk">#IDStudent</span>)
+              </div>
+            </div>
+          </div>
+          <div class="ldm-table-container tilt-3d">
+            <h3>LDM Tables Structure</h3>
+            <table class="data-table ldm-table">
+              <thead>
+                <tr>
+                  <th>Relation</th>
+                  <th>Primary Key (PK)</th>
+                  <th>Foreign Key (FK)</th>
+                  <th>Attributes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="entity student">Student</span></td>
+                  <td><code><u>IDStudent</u></code></td>
+                  <td>-</td>
+                  <td>Name, Field</td>
+                </tr>
+                <tr>
+                  <td><span class="entity interview">Interview</span></td>
+                  <td><code><u>InterviewID</u></code></td>
+                  <td><code>#IDStudent</code></td>
+                  <td>Date, Hour</td>
+                </tr>
+                <tr>
+                  <td><span class="entity registration">Registration</span></td>
+                  <td><code><u>RegistrationID</u></code></td>
+                  <td><code>#IDStudent</code></td>
+                  <td>Name, Email</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="key-legend">
+            <div class="legend-item">
+              <span class="pk-badge pulse">PK</span> Primary Key - Underlined, unique identifier
+            </div>
+            <div class="legend-item">
+              <span class="fk-badge pulse">FK</span> Foreign Key - Preceded by #, references another table
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4: SQL Tables -->
+      <section class="slide" data-slide="3">
+        <div class="slide-content">
+          <h2 class="slide-title animate-title">Physical Data Model (PDM) - SQL</h2>
+          <p class="slide-subtitle">Implementation using MySQL</p>
+          <!-- Added 3D flip cards for SQL -->
+          <div class="sql-cards">
+            <div class="sql-card card-3d-hover">
+              <div class="sql-card-header">
+                <span class="entity student">Student Table</span>
+              </div>
+              <pre class="sql-code"><code>
+CREATE TABLE Student (
+  IDStudent INT PRIMARY KEY,
+  Name VARCHAR(100) NOT NULL,
+  Field VARCHAR(50)
+);</code></pre>
+            </div>
+            <div class="sql-card card-3d-hover">
+              <div class="sql-card-header">
+                <span class="entity interview">Interview Table</span>
+              </div>
+              <pre class="sql-code"><code>
+CREATE TABLE Interview (
+  InterviewID INT PRIMARY KEY,
+  Date DATE NOT NULL,
+  Hour TIME,
+  IDStudent INT,
+  FOREIGN KEY (IDStudent) 
+    REFERENCES Student(IDStudent)
+);</code></pre>
+            </div>
+            <div class="sql-card card-3d-hover">
+              <div class="sql-card-header">
+                <span class="entity registration">Registration Table</span>
+              </div>
+              <pre class="sql-code"><code>
+CREATE TABLE Registration (
+  RegistrationID INT PRIMARY KEY,
+  Name VARCHAR(100),
+  Email VARCHAR(100) UNIQUE,
+  IDStudent INT,
+  FOREIGN KEY (IDStudent) 
+    REFERENCES Student(IDStudent)
+);</code></pre>
+            </div>
+          </div>
+          <div class="sql-note">
+            <p><strong>Note:</strong> The PDM is specific to the chosen DBMS (MySQL), written in SQL language.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 5: Relational Algebra -->
+      <section class="slide" data-slide="4">
+        <div class="slide-content">
+          <h2 class="slide-title animate-title">Relational Algebra</h2>
+          <p class="slide-subtitle">Manipulation Language for Relations</p>
+          <div class="algebra-grid">
+            <div class="algebra-section tilt-3d">
+              <h3>Set Operations</h3>
+              <!-- Added 3D rotating symbols -->
+              <div class="operation-cards">
+                <div class="op-card op-3d">
+                  <span class="op-symbol rotate-3d">U</span>
+                  <span class="op-title">Union</span>
+                  <span class="op-formula">R = R1 U R2</span>
+                  <span class="op-desc">Tuples in R1 OR R2</span>
+                </div>
+                <div class="op-card op-3d">
+                  <span class="op-symbol rotate-3d">∩</span>
+                  <span class="op-title">Intersection</span>
+                  <span class="op-formula">R = R1 ∩ R2</span>
+                  <span class="op-desc">Tuples in R1 AND R2</span>
+                </div>
+                <div class="op-card op-3d">
+                  <span class="op-symbol rotate-3d">-</span>
+                  <span class="op-title">Difference</span>
+                  <span class="op-formula">R = R1 - R2</span>
+                  <span class="op-desc">Tuples in R1 NOT in R2</span>
+                </div>
+                <div class="op-card op-3d">
+                  <span class="op-symbol rotate-3d">×</span>
+                  <span class="op-title">Cartesian Product</span>
+                  <span class="op-formula">R = R1 × R2</span>
+                  <span class="op-desc">All combinations</span>
+                </div>
+              </div>
+            </div>
+            <div class="algebra-section tilt-3d">
+              <h3>Relational Operations</h3>
+              <div class="operation-cards">
+                <div class="op-card highlight op-3d">
+                  <span class="op-symbol rotate-3d">σ</span>
+                  <span class="op-title">Selection</span>
+                  <span class="op-formula">σ<sub>condition</sub>(R)</span>
+                  <span class="op-desc">Filter rows by criteria</span>
+                </div>
+                <div class="op-card highlight op-3d">
+                  <span class="op-symbol rotate-3d">Π</span>
+                  <span class="op-title">Projection</span>
+                  <span class="op-formula">Π<sub>col1,col2</sub>(R)</span>
+                  <span class="op-desc">Select columns</span>
+                </div>
+                <div class="op-card highlight op-3d">
+                  <span class="op-symbol rotate-3d">⨝</span>
+                  <span class="op-title">Join</span>
+                  <span class="op-formula">R1 ⨝ R2</span>
+                  <span class="op-desc">Combine on common field</span>
+                </div>
+                <div class="op-card op-3d">
+                  <span class="op-symbol rotate-3d">/</span>
+                  <span class="op-title">Division</span>
+                  <span class="op-formula">R = R1 / R2</span>
+                  <span class="op-desc">Tuples associated with all</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="algebra-example tilt-3d">
+            <h3>Example: Find students from "Math" field</h3>
+            <div class="example-steps">
+              <div class="step pop-in">
+                <span class="step-label">Selection:</span>
+                <span class="step-formula">σ<sub>Field='Math'</sub>(Student)</span>
+              </div>
+              <div class="step pop-in delay-1">
+                <span class="step-label">Projection:</span>
+                <span class="step-formula">Π<sub>Name,Field</sub>(Student)</span>
+              </div>
+              <div class="step pop-in delay-2">
+                <span class="step-label">Join:</span>
+                <span class="step-formula">Student ⨝ Interview</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 6: MySQL vs Firebase -->
+      <section class="slide" data-slide="5">
+        <div class="slide-content">
+          <h2 class="slide-title animate-title">MySQL vs Firebase</h2>
+          <p class="slide-subtitle">Relational vs NoSQL Comparison</p>
+          <!-- Added 3D perspective table -->
+          <div class="comparison-container perspective-table">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th class="mysql-col">MySQL (Relational)</th>
+                  <th class="firebase-col">Firebase (NoSQL)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="row-3d">
+                  <td>Data Model</td>
+                  <td>Relations (Tables)</td>
+                  <td>JSON Documents</td>
+                </tr>
+                <tr class="row-3d">
+                  <td>Schema</td>
+                  <td>Fixed, predefined</td>
+                  <td>Flexible, dynamic</td>
+                </tr>
+                <tr class="row-3d">
+                  <td>Relationships</td>
+                  <td><span class="badge good">Foreign Keys</span></td>
+                  <td><span class="badge weak">Nested/References</span></td>
+                </tr>
+                <tr class="row-3d">
+                  <td>Query Language</td>
+                  <td>SQL + Relational Algebra</td>
+                  <td>NoSQL API</td>
+                </tr>
+                <tr class="row-3d">
+                  <td>Data Integrity</td>
+                  <td><span class="badge good">ACID Compliant</span></td>
+                  <td><span class="badge medium">Eventual Consistency</span></td>
+                </tr>
+                <tr class="row-3d">
+                  <td>Best Use</td>
+                  <td>Structured systems</td>
+                  <td>Real-time apps</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="why-mysql tilt-3d">
+            <h3>Why MySQL for Math Club Registration?</h3>
+            <div class="reasons">
+              <div class="reason pop-in">
+                <span class="reason-icon">1</span>
+                <span>Clear entity relationships with foreign keys</span>
+              </div>
+              <div class="reason pop-in delay-1">
+                <span class="reason-icon">2</span>
+                <span>Relational algebra operations (Selection, Projection, Join)</span>
+              </div>
+              <div class="reason pop-in delay-2">
+                <span class="reason-icon">3</span>
+                <span>Data integrity with primary/foreign key constraints</span>
+              </div>
+              <div class="reason pop-in delay-3">
+                <span class="reason-icon">4</span>
+                <span>Follows E/R to Relational Model transformation rules</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 7: Conclusion -->
+      <section class="slide" data-slide="6">
+        <div class="slide-content conclusion-slide">
+          <h2 class="slide-title animate-title">Conclusion</h2>
+          <div class="conclusion-content">
+            <!-- Added 3D animated flow -->
+            <div class="modeling-flow flow-3d">
+              <div class="flow-step pop-in">
+                <span class="flow-icon rotate-y">1</span>
+                <span class="flow-label">Reality</span>
+                <span class="flow-desc">Math Club needs</span>
+              </div>
+              <div class="flow-arrow animate-arrow">→</div>
+              <div class="flow-step pop-in delay-1">
+                <span class="flow-icon rotate-y">2</span>
+                <span class="flow-label">CDM</span>
+                <span class="flow-desc">E/R Model</span>
+              </div>
+              <div class="flow-arrow animate-arrow">→</div>
+              <div class="flow-step pop-in delay-2">
+                <span class="flow-icon rotate-y">3</span>
+                <span class="flow-label">LDM</span>
+                <span class="flow-desc">Relational Schema</span>
+              </div>
+              <div class="flow-arrow animate-arrow">→</div>
+              <div class="flow-step pop-in delay-3">
+                <span class="flow-icon rotate-y">4</span>
+                <span class="flow-label">PDM</span>
+                <span class="flow-desc">SQL Tables</span>
+              </div>
+            </div>
+            <div class="summary-points">
+              <div class="point slide-in-left">
+                <span class="point-number">1</span>
+                <span>CDM: Entities (Student, Interview, Registration) with cardinalities</span>
+              </div>
+              <div class="point slide-in-left delay-1">
+                <span class="point-number">2</span>
+                <span>LDM: Relations with PK (underlined) and FK (# symbol)</span>
+              </div>
+              <div class="point slide-in-left delay-2">
+                <span class="point-number">3</span>
+                <span>Relational Algebra: σ (Selection), Π (Projection), ⨝ (Join)</span>
+              </div>
+              <div class="point slide-in-left delay-3">
+                <span class="point-number">4</span>
+                <span>PDM: MySQL implementation with SQL CREATE TABLE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 8: NEW Thank You slide with image -->
+      <section class="slide" data-slide="7">
+        <div class="slide-content thank-you-slide">
+          <div class="thank-you-content">
+            <!-- 3D Animated Thank You Text -->
+            <div class="thank-you-3d">
+              <h1 class="thank-you-text">
+                <span class="letter" style="--i:0">T</span>
+                <span class="letter" style="--i:1">h</span>
+                <span class="letter" style="--i:2">a</span>
+                <span class="letter" style="--i:3">n</span>
+                <span class="letter" style="--i:4">k</span>
+                <span class="letter space" style="--i:5">&nbsp;</span>
+                <span class="letter" style="--i:6">Y</span>
+                <span class="letter" style="--i:7">o</span>
+                <span class="letter" style="--i:8">u</span>
+                <span class="letter" style="--i:9">!</span>
+              </h1>
+            </div>
+            
+            <!-- Floating 3D shapes -->
+            <div class="floating-shapes">
+              <div class="shape shape-1"></div>
+              <div class="shape shape-2"></div>
+              <div class="shape shape-3"></div>
+              <div class="shape shape-4"></div>
+            </div>
+
+            <!-- Thank You Image -->
+            <div class="thank-you-image-container">
+              <img src="./assests/PXL_20251214_133530623.PORTRAIT~2.jpg" alt="Thank You" class="thank-you-image">
+              <div class="image-glow"></div>
+            </div>
+
+            <p class="thank-you-subtitle">For Your Attention</p>
+            
+            <!-- Contact/Credits Section -->
+            <div class="credits-section">
+              <div class="credit-card tilt-3d">
+                <h4>Math Club Registration System</h4>
+                <p>Database Design Project</p>
+                <div class="tech-tags">
+                  <span class="tag">CDM</span>
+                  <span class="tag">LDM</span>
+                  <span class="tag">MySQL</span>
+                  <span class="tag">E/R Model</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Animated confetti effect -->
+            <div class="confetti">
+              <div class="confetti-piece"></div>
+              <div class="confetti-piece"></div>
+              <div class="confetti-piece"></div>
+              <div class="confetti-piece"></div>
+              <div class="confetti-piece"></div>
+              <div class="confetti-piece"></div>
+              <div class="confetti-piece"></div>
+              <div class="confetti-piece"></div>
+              <div class="confetti-piece"></div>
+              <div class="confetti-piece"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navigation">
+    <button class="nav-btn" id="prevBtn">← Previous</button>
+    <span class="slide-counter"><span id="currentSlide">1</span> / <span id="totalSlides">8</span></span>
+    <button class="nav-btn" id="nextBtn">Next →</button>
+  </nav>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar">
+    <div class="progress" id="progress"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
